@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+<p>
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Natalie's Personal Blog</title>
+</head>
+
+<body>
+
+    <h1>Welcome to Natalie's Personal Blog</h1>
+
+    <h2>About Me</h2>
+    <p>
+        My name is Iwuoha Natalie. I am a 300-level student in the Department of Medicine and Surgery.
+    </p>
+
+    <p>
+        I am enthusiastic, hardworking, and passionate about learning new things.
+    </p>
+
+    <h2>My Hobbies</h2>
+    <ul>
+        <li>Listening to music</li>
+        <li>Learning new skills</li>
+        <li>Reading</li>
+        <li>Web design</li>
+    </ul>
+
+    <h2>My Goals</h2>
+    <p>
+        I aspire to become an excellent medical doctor and continue developing my knowledge in technology and web development.
+    </p>
+
+    <h2>My First Blog Post</h2>
+    <p>
+        This is my first coding experience. I am excited to learn HTML and create websites. I hope to improve my skills and build more projects in the future.
+    </p>
+
+</body>
+
+</html>
+
+ </p>
+</body>
+
+</html>
